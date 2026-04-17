@@ -7,4 +7,3 @@ Dự án này là phiên bản nâng cấp của **Project Mini 2**, tập trung
 * **Frontend:** HTML5, JavaScript (ES6+)
 * **Styling:** SCSS (Sass)
 * **Framework:** Bootstrap (tích hợp tùy chỉnh qua SCSS)
-* **Backend:** JSON Server (Mock API)
